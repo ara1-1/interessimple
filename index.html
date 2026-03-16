@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interés simple – Explicación y ejemplo en Excel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 16px;
+      line-height: 1.6;
+    }
+    h1, h2 {
+      color: #1a4b7a;
+    }
+    .formula {
+      background: #f4f4f4;
+      padding: 10px;
+      border-left: 4px solid #1a4b7a;
+      margin: 10px 0;
+      font-family: "Courier New", monospace;
+    }
+    .card {
+      border: 1px solid #ddd;
+      padding: 12px;
+      border-radius: 6px;
+      margin-top: 16px;
+      background: #fafafa;
+    }
+    a.boton {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 16px;
+      background: #1a4b7a;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+    a.boton:hover {
+      background: #163c61;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Interés simple</h1>
+
+  <p>
+    El <strong>interés simple</strong> es una forma de calcular cuánto gana o cuesta un capital
+    (dinero inicial) en un cierto tiempo, usando una tasa fija. El interés se calcula
+    siempre sobre el <strong>mismo capital inicial</strong>, no se va acumulando.
+  </p>
+
+  <h2>Fórmula del interés simple</h2>
+
+  <div class="formula">
+    I = C × r × t  
+  </div>
+
+  <p>
+    Donde:
+  </p>
+  <ul>
+    <li><strong>C</strong>: capital (dinero inicial)</li>
+    <li><strong>r</strong>: tasa de interés (en forma decimal, por ejemplo 25% = 0.25)</li>
+    <li><strong>t</strong>: tiempo (en años, o convertido a años si está en días o meses)</li>
+  </ul>
+
+  <p>
+    Si el tiempo está en días y la tasa es anual, normalmente se usa:
+  </p>
+
+  <div class="formula">
+    I = C × r × (días / 360)
+  </div>
+
+  <h2>Ejemplo usado en el archivo de Excel</h2>
+
+  <div class="card">
+    <p>
+      Calcular el interés simple generado por un capital de <strong>10&nbsp;000</strong> a una tasa del
+      <strong>25% anual</strong> durante <strong>30 días</strong>.
+    </p>
+
+    <p>
+      Usando la fórmula:
+    </p>
+
+    <div class="formula">
+      I = 10&nbsp;000 × 0.25 × (30 / 360) = 208.33  
+      <br />
+      Monto final = 10&nbsp;000 + 208.33 = 10&nbsp;208.33
+    </div>
+
+    <p>
+      En el archivo de Excel, estas fórmulas se escriben así:
+    </p>
+
+    <ul>
+      <li><strong>Interés:</strong> <code>=A4*(B4/100)*(C4/360)</code></li>
+      <li><strong>Monto final:</strong> <code>=A4+D4</code></li>
+    </ul>
+  </div>
+
+  <h2>Descargar el archivo de ejemplo en Excel</h2>
+
+  <p>
+    Puedes descargar el archivo de ejemplo con el cálculo ya armado en Excel:
+  </p>
+
+  <!--
+    IMPORTANTE:
+    Coloca el archivo "interes_10000_25porc_30dias.xlsx"
+    en la misma carpeta que este archivo HTML, o ajusta la ruta del href.
+  -->
+  <a class="boton" href="interes_10000_25porc_30dias.xlsx" download>
+    Descargar ejemplo de interés simple (Excel)
+  </a>
+
+  <p style="margin-top: 12px; font-size: 0.9em; color: #555;">
+    Desde el celular, al tocar el botón se descargará el archivo y podrás abrirlo con Excel o una app compatible.
+  </p>
+
+</body>
+</html>
